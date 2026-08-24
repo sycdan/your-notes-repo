@@ -1,0 +1,6 @@
+compatibility-level: 2
+workspace: ./workspace
+backlog: 01a0320a-5646-7914-8871-33c0b6930924
+kb: ./kb
+bridge: 01a0320a-566d-765c-942d-305706cb065e
+work-branch-prefix: work/
